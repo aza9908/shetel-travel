@@ -1,7 +1,0 @@
-{
-  "cleanUrls": true,
-  "trailingSlash": false,
-  "outputDirectory": "public",
-  "buildCommand": "",
-  "framework": null
-}
